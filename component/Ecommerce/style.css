@@ -1,0 +1,315 @@
+.ecommerce {
+    --bg-pattern:  url("../../img/audiophile/assets/audiophile/icones/circle-pattern.svg");
+    --bg-mobile-speaker: url("../../img/audiophile/assets/audiophile/image-speaker_mobile.jpg");
+    --bg-desktop-speaker: url("../../img/audiophile/assets/audiophile/image-speaker_desktop.jpeg");
+    --bg-macaron: url("../../img/bonBonbon/assets/bonBonBon/macaron.jpg");
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 1rem auto;
+    padding: 1rem;
+}
+
+.ecommerce--modif-audiophile {
+    .ecommerce__price {
+        display: none;
+    }
+    .card__zx9 {
+        color: var(--fg-light, --fg-dark);
+        background-image: var(--bg-pattern);
+        background-color: var(--clr-orange, var(--bg-dark));
+        .ecommerce__desc {
+            opacity: 75%;
+        }
+        .ecommerce__action {
+            color: var(--fg-light, --fg-dark);
+            background-color: var(--bg-dark, --bg-light);
+        }
+    }
+    .card__zx7 {
+        background-image: var(--bg-mobile-speaker);
+        .ecommerce__img, .ecommerce__desc {
+            display: none;
+        }
+    }
+    .card__YX1 {
+        .ecommerce__desc {
+            display: none;
+        }
+        .card__desc {
+            background-color: var(--clr-light-gray, --bg-light);
+        }
+    }
+    .ecommerce__action {
+        color: var(--fg-dark);
+        border: 3px solid var(--clr-dark);
+    }
+}
+
+.ecommerce--modif-bonbon {
+    .ecommerce__price {
+        display: none;
+    }
+    .card__zx9 {
+        color: var(--fg-light, --fg-dark);
+        background-image: var(--bg-pattern);
+        background-color: var(--clr-pink, var(--bg-dark));
+        .ecommerce__desc {
+            opacity: 75%;
+        }
+        .ecommerce__action {
+            color: var(--fg-light, --fg-dark);
+            background-color: var(--clr-pink, --bg-light);
+        }
+    }
+    .card__zx7 {
+        color: var(--clr-pink);
+        background-image: var(--bg-macaron);
+        object-fit: cover;
+        .ecommerce__img, .ecommerce__desc {
+            display: none;
+        }
+    }
+    .card__YX1 {
+        .ecommerce__desc {
+            display: none;
+        }
+        .card__desc {
+            background-color: var(--clr-light-orange, --bg-light);
+        }
+    }
+    .ecommerce__action {
+        color: var(--clr-pink, --fg-dark);
+        border: 3px solid var(--clr-pink);
+    }
+}
+
+.ecommerce--modif-lePtitPeuple {
+    h2 {
+        margin: 1rem auto;
+        padding: 1rem;
+        text-align: center;
+        text-transform: uppercase;
+        font-family: var(--ff-title);
+        letter-spacing: 2px;
+    }
+    .ecommerce__card-img {
+        padding: 1rem 0;
+        width: 500px;
+        background-color: var(--clr-green-forest, --bg-dark);
+        border-radius: 20px;
+    }
+    .ecommerce__img {
+        margin: 1rem;
+        width: 300px;
+        border: 2px solid var(--clr-gold);
+    }
+    .ecommerce__title {
+        margin: 1rem 0;
+        padding: 0;
+        font-family: var(--ff-sans);
+        color: var(--clr-gold, --fg-dark);
+    }
+    .ecommerce__desc {
+        color: var(--clr-ivory, --fg-light);
+    }
+    .ecommerce__price {
+        font-weight: bold;
+        font-size: 1.5rem;
+        color: var(--clr-ivory, --fg-light);
+        .ecommerce__devise {
+            padding: 0.5rem;
+            font-weight: normal;
+            font-size: 1rem;
+        }
+    }
+    .ecommerce__action {
+        color: var(--clr-ivory, --fg-light);
+        background-color: var(--clr-redberry, --bg-dark);
+        transition: background-color 0.3s ease-in-out;
+    }
+    .ecommerce__action:hover {
+        color: var(--clr-ivory, --fg-light);
+        background-color: var(--clr-gold, --bg-dark);
+        transform: translateY(-2px);
+    }
+}
+
+/* General */
+.ecommerce__card-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.ecommerce__img {
+    width: 150px;
+}
+
+.card__desc {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    padding: 1rem 0 0;
+    gap: 1rem;
+}
+
+.ecommerce__title {
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.ecommerce__desc {
+    width: 300px;
+    font-size: 1em;
+}
+
+.ecommerce__colors {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    gap: 1rem;
+}
+
+.ecommerce__img-clr {
+    width: 25px;
+    object-fit: cover;
+    border: 1px solid var(--clr-dark);
+    border-radius: 100%;
+}
+
+.ecommerce__action {
+    margin: 1rem 0;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.75em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+/* Cible */
+.card__zx9 {
+    align-items: center;
+    width: 400px;
+    padding-top: 3rem;
+    text-align: center;
+    background-position: 50% 20%;
+    background-size: 400px;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    .card__desc {
+        align-items: center;
+    }
+    .ecommerce__title {
+        font-size: 3em;
+    };
+    .ecommerce__action {
+        font-size: 1em;
+        font-weight: normal;
+    }
+}
+
+.card__zx7 {
+    width: 400px;
+    background-position: 50% 20%;
+    background-size: 400px;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+
+.card__YX1 {
+    width: 400px;
+    margin: 0;
+    padding: 0;
+    border-radius: 10px;
+    .ecommerce__card-img {
+        margin: 1rem 0 0;
+        padding: 0;
+        width: inherit;
+    }
+    .ecommerce__img {
+        width: inherit;
+        border-radius: 10px;
+    }
+    .card__desc {
+        margin: 2rem 0 0;
+        padding: 1rem 2rem 2rem;
+        width: inherit;
+        border-radius: 10px;
+    }
+    .ecommerce__action {
+        text-transform: capitalize;
+    }
+}
+
+@media (min-width: 864px) {
+    .ecommerce{
+        flex-direction: column;
+    }
+    
+    .ecommerce--modif-lePtitPeuple {
+        .ecommerce__card-img {
+            width: 800px;
+        }
+    }
+    
+    .ecommerce__card-img {
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .ecommerce__img {
+        width: 400px;
+    }
+
+    .card__desc {
+        align-items: start;
+        text-align: start;
+    }
+
+    .card__zx9 {
+        width: 900px;
+        padding-bottom: 0;
+        background-position: 30% 25%;
+        background-size: 700px;
+        .ecommerce__card-img {
+            align-items: start;
+        }
+        .ecommerce__title {
+            font-size: 3em;
+        }
+    }
+
+    .card__zx7 {
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        width: 900px;
+        padding: 5rem 6rem;
+        background-position: 0% 55%;
+        background-size: 900px;
+    }
+
+    .card__YX1 {
+        width: 550px;
+        .ecommerce__img {
+            height: 320px;
+            object-fit: cover;
+        }
+        .card__desc {
+             display: flex;
+            justify-content: center;
+            align-items: start;
+            margin: 0;
+            padding: 4.5rem 5rem;
+        }
+    }
+}

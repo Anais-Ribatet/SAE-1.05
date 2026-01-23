@@ -1,0 +1,36 @@
+/* Import des polices */
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  /* Primitive Tokens */
+  --clr-dark: #000000;
+  --clr-light: #FFFFFF;
+
+  /* Audiophile */
+  --clr-gray: #CFCFCF;
+  --clr-orange: #D87D4A;
+  --clr-light-gray: #F1F1F1;
+
+  /* BonBonbon */
+  --clr-pink: #DB4D9A;
+  --clr-gray-pink: #E6D5D5;
+  --clr-light-orange: #FFF9F0;
+
+  /* Le P'tit Peuple */
+  --clr-redberry: #B23A48;
+  --clr-green-forest: #1F3D2B;
+  --clr-gold: #D4A017;
+  --clr-dark-brown: #221b18;
+  --clr-ivory: #F5F1E8;
+
+  /* Semantic Tokens */
+  --fg-dark: var(--clr-dark);
+  --fg-light: var(--clr-light);
+
+  --bg-dark: var(--clr-dark);
+  --bg-light: var(--clr-light);
+
+  --ff-sans: "Poppins", sans-serif;
+  --ff-title: "Bubblegum sans", sans-serif;
+}

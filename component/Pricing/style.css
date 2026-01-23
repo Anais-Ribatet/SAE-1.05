@@ -1,0 +1,39 @@
+.pricing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 2rem auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+.pricing--modif-lePtitPeuple {
+    background-color: var(--clr-green-forest, --bg-dark);
+    .pricing__title {
+        font-family: var(--ff-title);
+        letter-spacing: 2px;
+        color: var(--clr-gold, --fg-light);
+    }
+    .pricing__desc {
+        color: var(--clr-ivory, --fg-light);
+    }
+    .pricing__action {
+        color: var(--clr-ivory, --fg-light);
+        background-color: var(--clr-redberry, --bg-dark);
+        transition: background-color 0.3s ease-in-out;
+    }
+    .pricing__action:hover {
+        color: var(--clr-ivory, --fg-light);
+        background-color: var(--clr-gold, --bg-dark);
+        transform: translateY(-2px);
+    }
+}
+
+.pricing__title {
+    text-transform: uppercase;
+}
+
+.pricing__action {
+    margin: 2rem;
+}

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/global.css"/>
+    <title>StartUp lePtitPeuples</title>
+</head>
+<body style="background-color: var(--clr-ivory, --bg-light); color: var(--clr-dark-brown, --fg-dark);">
+    <!-- Utlisation des templates -->
+    <div id="content"></div>
+
+    <!-- Imports des composants et donnees -->
+    <script type="module">
+        // import composant Container
+        import {Container} from "./component/Container/index.js";
+
+        // import composant Navigation
+        import {Navigation} from "./component/Nav/index.js";
+        import {NavigationData} from "./data/lePtitPeuple/NavigationData.js";
+
+        // import composant Hero
+        import {Hero} from "./component/Hero/index.js";
+        import {HeroData} from "./data/lePtitPeuple/HeroData.js";
+
+        // import composant CallAction
+        import {CallAction} from "./component/Call to Action/index.js";
+        import {CallActionData} from "./data/lePtitPeuple/CallActionData.js";
+
+        // import composant Content
+        import {Content} from "./component/Content/index.js";
+        import {ContentData} from "./data/lePtitPeuple/ContentData.js";
+
+        // import composant Features
+        import {Features} from "./component/Features/index.js";
+        import {FeaturesData} from "./data/lePtitPeuple/FeaturesData.js";
+
+        // import composant Team
+        import {Team} from "./component/Team/index.js";
+        import {TeamData} from "./data/lePtitPeuple/TeamData.js";
+
+        // import composant Showcase
+        import {Showcase} from "./component/Showcase/index.js";
+        import {ShowcaseData} from "./data/lePtitPeuple/ShowcaseData.js";
+
+        // import composant E-commerce
+        import {Ecommerce} from "./component/Ecommerce/index.js";
+        import {EcommerceData} from "./data/lePtitPeuple/EcommerceData.js";
+
+        // import composant Pricing
+        import {Pricing} from "./component/Pricing/index.js";
+        import {PricingData} from "./data/lePtitPeuple/PricingData.js";
+
+        // import composant Forms
+        import {Forms} from "./component/Forms/index.js";
+        import {FormsData} from "./data/lePtitPeuple/FormsData.js";
+
+        // import composant Testimonies
+        import {Testimonies} from "./component/Testimonies/index.js";
+        import {TestimoniesData} from "./data/lePtitPeuple/TestimoniesData.js";
+
+        // import composant Contacts
+        import {Contacts} from "./component/Contacts/index.js";
+        import {ContactsData} from "./data/lePtitPeuple/ContactsData.js";
+
+        // import composant Footer
+        import {Footer} from "./component/Footer/index.js";
+        import {FooterData} from "./data/lePtitPeuple/FooterData.js";
+        
+        // Affichage dans la div
+        
+        // En tête
+        Hero.addNav(NavigationData[0], "nav--modif-lePtitPeuple");
+        Hero.addAction(CallActionData[0], "hero__action");
+        Hero.render("#content", HeroData[0], "hero--modif-lePtitPeuple");
+
+        // A propos
+        Content.render("#content", ContentData[0], "content--modif-lePtitPeuple");
+
+        // Caracteristiques
+        Features.addAction(CallActionData[1], "features__action")
+
+        Container.addContent(Features, FeaturesData[0]);
+        Container.addContent(Features, FeaturesData[1]);
+        Container.addContent(Features, FeaturesData[2]);
+
+        Container.render("#content", "features--modif-lePtitPeuple");
+
+        Container.clearContent();
+
+        // Equipe
+        Container.addTitle("Notre équipe de farceurs");
+
+        Container.addContent(Team, TeamData[0]);
+        Container.addContent(Team, TeamData[1]);
+        Container.addContent(Team, TeamData[2]);
+        Container.addContent(Team, TeamData[3]);
+
+        Container.render("#content", "team--modif-lePtitPeuple");
+
+        Container.clearContent();
+
+        // Showcase
+        Container.addTitle("Les pranks qui cartonnent");
+
+        Showcase.addAction(CallActionData[1], "showcase__action");
+        
+        Container.addContent(Showcase, ShowcaseData[0]);
+        Container.addContent(Showcase, ShowcaseData[1]);
+        Container.addContent(Showcase, ShowcaseData[2]);
+
+        Container.render("#content", "showcase--modif-lePtitPeuple");
+
+        Container.clearContent();
+
+        // Commerce
+        Container.addTitle("Nos produits");
+
+        Ecommerce.addAction(CallActionData[2], "ecommerce__action");
+
+        Container.addContent(Ecommerce, EcommerceData[0]);
+        Container.addContent(Ecommerce, EcommerceData[1]);
+        Container.addContent(Ecommerce, EcommerceData[2]);
+
+        Container.render("#content", "ecommerce--modif-lePtitPeuple");
+
+        Container.clearContent();
+
+        // Pricing
+        Pricing.addAction(CallActionData[3], "pricing__action");
+        Pricing.render("#content", PricingData[0], "pricing--modif-lePtitPeuple");
+
+        // Avis
+        Container.addTitle("Les retours de nos diablotins !");
+
+        Container.addContent(Testimonies, TestimoniesData[0]);
+        Container.addContent(Testimonies, TestimoniesData[1]);
+        Container.addContent(Testimonies, TestimoniesData[2]);
+
+        Container.render("#content", "testimonies--modif-lePtitPeuple");
+
+        Container.clearContent();
+
+        Forms.render("#content", FormsData[0], "form--modif-lePtitPeuple");
+        
+        // Pied de page
+        Forms.addAction(CallActionData[4], "footer__action");
+
+        Footer.addNav(NavigationData[0], "nav--modif-footer");
+        Footer.addContacts(ContactsData[0], "contacts--modif-lePtitPeuple");
+        Footer.addForm(FormsData[1]);
+        Footer.render("#content", FooterData[0], "footer--modif-lePtitPeuple");
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+.contacts {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 1rem auto;
+    padding: 1rem;
+    text-align: center;
+}
+.contacts--modif-lePtitPeuple {
+    .contacts__title {
+        font-family: var(--ff-title);
+        letter-spacing: 2px;
+    }
+}
+
+.contacts__infos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.contacts__desc {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+@media (min-width: 864px){
+    .contacts {
+        align-items: start;
+    }
+    .contacts__infos {
+        justify-content: start;
+        align-items: start;
+        flex-direction: column;
+        margin: 0 auto;
+        padding: 1rem;
+    }
+    .contacts__desc {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        flex-direction: row;
+        gap: 2rem
+    }
+}

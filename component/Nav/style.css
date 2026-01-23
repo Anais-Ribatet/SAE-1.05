@@ -1,0 +1,133 @@
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 0;
+    padding: 1rem 2rem;
+    gap: 1rem;
+}
+
+.nav--modif-audiophile{
+    color: var(--fg-light, --fg-dark);
+    background-color: var(--clr-dark, --bg-dark);
+    border-bottom: 0.5px solid var(--clr-gray);
+    .nav__burger-icon, .nav__panier-icon {
+        background-color: var(--bg-light);
+    }
+}
+
+.nav--modif-bonbon{
+    color: var(--fg-light, --fg-dark);
+    background-color: var(--clr-pink, --bg-dark);
+    .nav__burger-icon, .nav__panier-icon {
+        background-color: var(--bg-light);
+    }
+}
+
+.nav--modif-lePtitPeuple {
+    color: var(--clr-gold);
+    background-color: var(--clr-dark-brown, --bg-light);
+    border-bottom: 1px solid var(--clr-ivory);
+    .nav__burger-icon, .nav__panier-icon {
+        background-color: var(--clr-gold);
+    }
+    .nav__logo {
+        font-family: var(--ff-title);
+        letter-spacing: 2px;
+    }
+}
+
+.nav--modif-footer {
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    .nav__burger-icon, .navigation__panier {
+        display: none;
+    }
+    .nav__logo {
+        align-items: center;
+        text-transform: none;
+        font-family: var(--ff-title);
+        letter-spacing: 2px;
+    }
+    .nav__menu {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        margin: 1rem;
+        padding: 1rem;
+    }
+    .nav__link {
+        color: var(--clr-light, --fg-light);
+    }
+
+}
+/* Cache le menu */
+.nav__menu {
+    display: none;
+}
+
+.nav__burger-icon {
+    margin: 1rem;
+    padding: 0.5rem;
+    /* Changer couleur */
+    mask: url("../../img/lePtitPeuple/assets/icons/burger.svg") no-repeat center / contain;
+    -webkit-mask: url("../../img/lePtitPeuple/assets/icons/burger.svg") no-repeat center / contain;
+    mask-size: 25px;
+}
+
+.nav__panier-icon {
+    display: flex;
+    justify-content: right;
+    margin: 1rem;
+    padding: 0.5rem;
+    /* Changer couleur */
+    mask: url("../../img/lePtitPeuple/assets/icons/panier.svg") no-repeat center / contain;
+    -webkit-mask: url("../../img/lePtitPeuple/assets/icons/panier.svg") no-repeat center / contain;
+    mask-size: 20px;
+}
+
+@media (min-width: 864px) {
+    .nav {
+        justify-content: space-between;
+        border-bottom: none;
+    }
+
+    .nav--modif-audiophile, .nav--modif-bonbon {
+        .nav__link {
+            color: var(--clr-light, --fg-light);
+        }
+    }
+
+    .nav--modif-lePtitPeuple {
+        .nav__link {
+            color: var(--clr-ivory);
+        }
+    }
+
+    .nav--modif-footer {
+        .nav__menu {
+            flex-direction: row;
+        }
+    }
+
+    .nav__logo {
+        margin: 0 5rem;
+    }
+
+    .nav__menu {
+        display: flex;
+        justify-content: center;
+        margin: 1rem;
+        padding: 1rem;
+    }
+
+    .nav__item {
+        margin: 0rem 1rem;
+    }
+
+    /* Cache le burger */
+    .nav__burger-icon {
+        display: none;
+    }
+}

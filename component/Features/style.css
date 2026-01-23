@@ -1,0 +1,68 @@
+.features {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 auto;
+    padding: 1rem;
+    text-align: center;
+}
+
+.features--modif-lePtitPeuple {
+    .features {
+        color: var(--clr-ivory, --fg-light);
+        background-color: var(--clr-green-forest);
+        border-radius: 20px;
+    }
+    .features__image {
+        filter: invert(1);
+    }
+    .features__title {
+        color: var(--clr-gold, --fg-dark);
+    }
+    .features__action {
+        color: var(--clr-redberry, --bg-dark);
+        transition: color 0.3s ease-in-out;
+        .callaction__fleche {
+            padding: 0 1rem;
+        }
+    }
+    .features__action:hover {
+        color: var(--clr-gold, --fg-dark);
+        transform: translateY(-2px);
+    }
+    .container__card {
+        gap: 1rem;
+    }
+}
+
+.features__image {
+    padding: 1rem;
+    width: 100px;
+}
+
+.features__donnees {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 1rem 0 0;
+    gap: 1rem;
+}
+
+.features__title {
+    text-transform: capitalize;
+}
+
+.features__desc {
+    width: 500px;
+}
+
+@media (min-width: 864px) {
+    .features--modif-lePtitPeuple {
+        .container__card {
+            align-items: baseline;
+            flex-direction: row;
+        }
+    }
+}

@@ -1,0 +1,70 @@
+.team {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 2rem auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+.team--modif-lePtitPeuple {
+    h2 {
+        margin: 2rem auto;
+        padding: 1rem;
+        text-align: center;
+        text-transform: uppercase;
+        font-family: var(--ff-title);
+        letter-spacing: 2px;
+    }
+    .team__profil {
+        border: 5px double var(--clr-gold);
+    }
+    .team__name {
+        color: var(--clr-green-forest, --fg-dark);
+    }
+    .team__job {
+        color: var(--clr-ivory, --fg-light);
+        background-color: var(--clr-redberry);
+        border-radius: 5px;
+    }
+}
+
+.team__profil {
+    width: 150px;
+    border-radius: 100%;
+}
+
+.team__name {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem auto;
+    padding: 0 1rem;
+    gap: 1rem;
+}
+
+.team__job {
+    padding: 0.5rem 1rem;
+    width: 200px;
+    font-size: 0.75rem;
+    font-weight: lighter;
+    text-transform: capitalize;
+}
+
+.team__desc {
+    width: 500px;
+}
+
+@media (min-width: 864px) {
+    .team--modif-lePtitPeuple {
+        .container__card {
+            margin: 0 5rem;
+            padding: 2rem;
+            align-items: baseline;
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+    }
+}

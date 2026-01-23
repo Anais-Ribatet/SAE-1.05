@@ -1,0 +1,141 @@
+.hero {
+    --_bg-mobile-audiophile: url("../../img/audiophile/assets/audiophile/image-hero_mobile.jpg");
+    --_bg-mobile-bonbon: url("../../img/bonBonbon/assets/bonBonBon/image-hero_mobile.jpg");
+    --_bg-desktop-audiophile: url("../../img/audiophile/assets/audiophile/image-herao_desktop.jpeg");
+    --_bg-desktop-bonbon: url("../../img/bonBonbon/assets/bonBonBon/image-hero_descktop.jpg");
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 2rem auto;
+    padding: 0 0 10rem;
+    gap: 1rem;
+    text-align: center;
+}
+
+.hero--modif-audiophile {
+    color: var(--fg-light, --fg-dark);
+    background-image: var(--_bg-mobile-audiophile);
+    background-position: center;
+    background-size: 70rem;
+    background-repeat: no-repeat;
+    .hero__subtitle, .hero__desc {
+        color: var(--clr-gray, --fg-dark);
+    }
+    .hero__action {
+        color: var(--fg-light, --fg-light);
+        background-color: var(--clr-orange, --bg-dark);
+    }
+}
+
+.hero--modif-bonbon {
+    color: var(--clr-pink, --fg-dark);
+    background-image: var(--_bg-mobile-bonbon);
+    background-position: center;
+    background-size: 35rem;
+    background-repeat: no-repeat;
+    .hero__action {
+        color: var(--fg-light, --fg-light);
+        background-color: var(--clr-pink, --bg-dark);
+    }
+}
+
+.hero--modif-lePtitPeuple {
+    color: var(--clr-ivory, --fg-light);
+    background-color: var(--clr-green-forest, --bg-dark);
+    .hero__subtitle {
+        display: none;
+    }
+    .hero__title {
+        font-family: var(--ff-title);
+        letter-spacing: 2px;
+    }
+    .hero__action {
+        color: var(--clr-ivory, --fg-light);
+        background-color: var(--clr-redberry, --bg-dark);
+        transition: background-color 0.2s ease-in-out;
+    }
+    .hero__action:hover {
+        color: var(--clr-ivory, --fg-light);
+        background-color: var(--clr-gold, --bg-dark);
+        transform: translateY(-2px);
+    }
+}
+
+.hero__infos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 5rem;
+    gap: 1rem;
+}
+
+.hero__nav{
+    align-self: stretch;
+    margin: 0 0 10rem;
+}
+
+.hero__subtitle {
+    font-size: 1.5rem;
+    font-weight: lighter;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+}
+
+.hero__title {
+    max-width: 800px;
+    font-size: 4.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: capitalize;
+}
+
+.hero__desc {
+    max-width: 600px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.hero__action {
+    width: 200px;
+}
+
+
+@media (min-width: 864px) {
+    .hero {
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        text-align: start;
+    }
+
+    .hero--modif-audiophile {
+        padding: 0 0 20rem;
+        background-image: var(--_bg-desktop-audiophile);
+        background-size: 160rem;
+    }
+
+    .hero--modif-bonbon {
+        padding: 0 0 20rem;
+        background-image: var(--_bg-desktop-bonbon);
+        background-size: 160rem;
+    }
+
+    .hero__infos {
+        align-items: baseline;
+        margin: 0 5rem;
+        gap: 1rem;
+    }
+
+    .hero__subtitle {
+        font-size: 1.5rem;
+        letter-spacing: 10px;
+    }
+
+    .hero__action {
+        margin: 2rem 15rem;
+    }
+}

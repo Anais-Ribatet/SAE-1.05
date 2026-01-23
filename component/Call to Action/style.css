@@ -1,0 +1,18 @@
+.callaction {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0;
+    padding: 1rem 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.callaction__button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}

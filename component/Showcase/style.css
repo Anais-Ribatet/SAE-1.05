@@ -1,0 +1,141 @@
+.showcase {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    flex-direction: column;
+    margin: 2rem;
+    padding: 5rem 5rem 2rem;
+    gap: 1rem;
+    height: 200px;
+    width: 400px;
+    text-transform: uppercase;
+    border-radius: 10px;
+}
+
+.showcase--modif-audiophile {
+    .showcase {
+        background-color: var(--clr-light-gray, --bg-dark);
+    }
+    .showcase__img {
+        filter: drop-shadow(0px 20px 50px var(--clr-dark));
+    }
+
+    .showcase__action{
+        color: var(--fg-dark, --fg-dark);
+        .callaction__fleche {
+            padding: 0 1rem;
+            background-color: var(--clr-orange);
+            /* Changer couleur */
+            mask: url("../../img/audiophile/assets/audiophile/icones/fleche.svg") no-repeat center / contain;
+            -webkit-mask: url("../../img/audiophile/assets/audiophile/icones/fleche.svg") no-repeat center / contain;
+            mask-size: 15px;
+        }
+    }
+}
+
+.showcase--modif-bonbon {
+    .showcase {
+        background-color: var(--clr-light-orange, --bg-dark);
+    }
+    .showcase__img {
+        filter: drop-shadow(0px 30px 40px var(--clr-pink));
+    }
+
+    .showcase__action{
+        color: var(--fg-dark, --fg-dark);
+        .callaction__fleche {
+            padding: 0 1rem;
+            background-color: var(--clr-pink);
+            /* Changer couleur */
+            mask: url("../../img/audiophile/assets/audiophile/icones/fleche.svg") no-repeat center / contain;
+            -webkit-mask: url("../../img/audiophile/assets/audiophile/icones/fleche.svg") no-repeat center / contain;
+            mask-size: 15px;
+        }
+    }
+}
+
+.showcase--modif-lePtitPeuple {
+    background-color: var(--clr-green-forest, --bg-dark);
+    h2 {
+        margin: 2rem auto;
+        padding: 1rem;
+        text-align: center;
+        text-transform: uppercase;
+        font-family: var(--ff-title);
+        letter-spacing: 2px;
+        color: var(--clr-gold, --fg-light);
+    }
+    .showcase {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: fit-content;
+        padding: 2rem;
+        background-color: var(--clr-ivory, --bg-dark);
+    }
+    .showcase__img {
+        width: 300px;
+        border: 2px solid var(--clr-gold);
+    }
+    .showcase__title {
+        margin: 1rem;
+        padding: 0;
+        font-family: var(--ff-sans);
+        color: var(--clr-dark-brown, --fg-dark);
+    }
+    .showcase__action{
+        color: var(--clr-redberry, --fg-dark);
+        .callaction__fleche {
+            padding: 0 1rem;
+        }
+    }
+    .showcase__action{
+        color: var(--clr-redberry, --fg-dark);
+        transition: color 0.2s ease-in-out;
+        .callaction__fleche {
+            padding: 0 1rem;
+        }
+    }
+    .showcase__action:hover {
+        color: var(--clr-gold);
+        transform: translateY(-2px);
+    }
+}
+
+.showcase__img {
+    width: 100px;
+}
+
+.showcase__text {
+    text-align: center;
+    gap: 1rem;
+}
+
+.showcase__desc {
+    margin: 0;
+    padding: 0;
+    text-transform: none;
+}
+
+.showcase__action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+    padding: 0 1rem;
+    font-weight: bold;
+}
+
+@media (min-width: 864px) {
+    .showcase__list {
+        flex-direction: row;
+    }
+    .showcase--modif-audiophile, .showcase--modif-bonbon, .showcase--modif-lePtitPeuple {
+        .container__card {
+            align-items: start;
+            flex-direction: row;
+            margin: 2rem;
+            padding: 1rem;
+        }
+    }
+}
